@@ -1,8 +1,11 @@
 # Display name of the workflow in the GitHub Actions tab
 name: Print File Content CI/CD
 
-# Events that trigger this workflow (any push or pull request)
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 
 jobs:
   # Define a single job named 'print-file'
